@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="./hero.svg" alt="Buğrahan Öz, Full-Stack and AI Engineer" />
+<img width="100%" src="https://raw.githubusercontent.com/BugrahanOz/BugrahanOz/main/hero.svg?v=2" />
 
 <br/><br/>
 
