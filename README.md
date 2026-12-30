@@ -1,12 +1,10 @@
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/BugrahanOz/BugrahanOz/main/hero.svg?v=2" />
+<a href="https://bugrahanoz.github.io"><img width="100%" src="./hero.svg" alt="Buğrahan Öz, Software Engineer, Full-Stack and AI" /></a>
 
 <br/><br/>
 
-<a href="https://bugrahanoz.github.io">
-  <img width="100%" src="./tour.webp" alt="Behind the curtain: a tour of what I build" />
-</a>
+<a href="https://bugrahanoz.github.io"><img width="100%" src="./tour.webp" alt="Behind the curtain: a tour of what I build" /></a>
 
 **👆 Click to see it live**
 
